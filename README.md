@@ -1,5 +1,5 @@
 
-explanation video:
+
 https://github.com/user-attachments/assets/8a9bc7e1-e403-46d9-904d-f9d83877807e
 
 # fridge-to-food2
