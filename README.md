@@ -18,5 +18,3 @@ Enter your available ingredients, and the app calls the OpenAI API with a forced
 - **OpenAI API** for structured recipe generation
 - Proper loading, error, and stale-response handling on the frontend
 
-## Notes
-Initially scaffolded with Lovable and iterated on from there.
